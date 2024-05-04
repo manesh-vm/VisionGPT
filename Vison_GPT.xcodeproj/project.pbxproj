@@ -1,0 +1,490 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		84342C7D2BE6422E00A73DD4 /* RealityKitContent in Frameworks */ = {isa = PBXBuildFile; productRef = 84342C7C2BE6422E00A73DD4 /* RealityKitContent */; };
+		84342C7F2BE6422E00A73DD4 /* Vison_GPTApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84342C7E2BE6422E00A73DD4 /* Vison_GPTApp.swift */; };
+		84342C812BE6422E00A73DD4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84342C802BE6422E00A73DD4 /* ContentView.swift */; };
+		84342C832BE6422F00A73DD4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 84342C822BE6422F00A73DD4 /* Assets.xcassets */; };
+		84342C862BE6422F00A73DD4 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 84342C852BE6422F00A73DD4 /* Preview Assets.xcassets */; };
+		84342C912BE6422F00A73DD4 /* Vison_GPTTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84342C902BE6422F00A73DD4 /* Vison_GPTTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		84342C8D2BE6422F00A73DD4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 84342C6F2BE6422E00A73DD4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 84342C762BE6422E00A73DD4;
+			remoteInfo = Vison_GPT;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		84342C772BE6422E00A73DD4 /* Vison_GPT.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Vison_GPT.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		84342C7B2BE6422E00A73DD4 /* RealityKitContent */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RealityKitContent; sourceTree = "<group>"; };
+		84342C7E2BE6422E00A73DD4 /* Vison_GPTApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vison_GPTApp.swift; sourceTree = "<group>"; };
+		84342C802BE6422E00A73DD4 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		84342C822BE6422F00A73DD4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		84342C852BE6422F00A73DD4 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		84342C872BE6422F00A73DD4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		84342C8C2BE6422F00A73DD4 /* Vison_GPTTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Vison_GPTTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		84342C902BE6422F00A73DD4 /* Vison_GPTTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vison_GPTTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		84342C742BE6422E00A73DD4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84342C7D2BE6422E00A73DD4 /* RealityKitContent in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84342C892BE6422F00A73DD4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		84342C6E2BE6422E00A73DD4 = {
+			isa = PBXGroup;
+			children = (
+				84342C792BE6422E00A73DD4 /* Vison_GPT */,
+				84342C7A2BE6422E00A73DD4 /* Packages */,
+				84342C8F2BE6422F00A73DD4 /* Vison_GPTTests */,
+				84342C782BE6422E00A73DD4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		84342C782BE6422E00A73DD4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				84342C772BE6422E00A73DD4 /* Vison_GPT.app */,
+				84342C8C2BE6422F00A73DD4 /* Vison_GPTTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		84342C792BE6422E00A73DD4 /* Vison_GPT */ = {
+			isa = PBXGroup;
+			children = (
+				84342C7E2BE6422E00A73DD4 /* Vison_GPTApp.swift */,
+				84342C802BE6422E00A73DD4 /* ContentView.swift */,
+				84342C822BE6422F00A73DD4 /* Assets.xcassets */,
+				84342C872BE6422F00A73DD4 /* Info.plist */,
+				84342C842BE6422F00A73DD4 /* Preview Content */,
+			);
+			path = Vison_GPT;
+			sourceTree = "<group>";
+		};
+		84342C7A2BE6422E00A73DD4 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				84342C7B2BE6422E00A73DD4 /* RealityKitContent */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		84342C842BE6422F00A73DD4 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				84342C852BE6422F00A73DD4 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		84342C8F2BE6422F00A73DD4 /* Vison_GPTTests */ = {
+			isa = PBXGroup;
+			children = (
+				84342C902BE6422F00A73DD4 /* Vison_GPTTests.swift */,
+			);
+			path = Vison_GPTTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		84342C762BE6422E00A73DD4 /* Vison_GPT */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84342C942BE6422F00A73DD4 /* Build configuration list for PBXNativeTarget "Vison_GPT" */;
+			buildPhases = (
+				84342C732BE6422E00A73DD4 /* Sources */,
+				84342C742BE6422E00A73DD4 /* Frameworks */,
+				84342C752BE6422E00A73DD4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Vison_GPT;
+			packageProductDependencies = (
+				84342C7C2BE6422E00A73DD4 /* RealityKitContent */,
+			);
+			productName = Vison_GPT;
+			productReference = 84342C772BE6422E00A73DD4 /* Vison_GPT.app */;
+			productType = "com.apple.product-type.application";
+		};
+		84342C8B2BE6422F00A73DD4 /* Vison_GPTTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84342C972BE6422F00A73DD4 /* Build configuration list for PBXNativeTarget "Vison_GPTTests" */;
+			buildPhases = (
+				84342C882BE6422F00A73DD4 /* Sources */,
+				84342C892BE6422F00A73DD4 /* Frameworks */,
+				84342C8A2BE6422F00A73DD4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				84342C8E2BE6422F00A73DD4 /* PBXTargetDependency */,
+			);
+			name = Vison_GPTTests;
+			productName = Vison_GPTTests;
+			productReference = 84342C8C2BE6422F00A73DD4 /* Vison_GPTTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		84342C6F2BE6422E00A73DD4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					84342C762BE6422E00A73DD4 = {
+						CreatedOnToolsVersion = 15.3;
+					};
+					84342C8B2BE6422F00A73DD4 = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = 84342C762BE6422E00A73DD4;
+					};
+				};
+			};
+			buildConfigurationList = 84342C722BE6422E00A73DD4 /* Build configuration list for PBXProject "Vison_GPT" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 84342C6E2BE6422E00A73DD4;
+			productRefGroup = 84342C782BE6422E00A73DD4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				84342C762BE6422E00A73DD4 /* Vison_GPT */,
+				84342C8B2BE6422F00A73DD4 /* Vison_GPTTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		84342C752BE6422E00A73DD4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84342C862BE6422F00A73DD4 /* Preview Assets.xcassets in Resources */,
+				84342C832BE6422F00A73DD4 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84342C8A2BE6422F00A73DD4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		84342C732BE6422E00A73DD4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84342C812BE6422E00A73DD4 /* ContentView.swift in Sources */,
+				84342C7F2BE6422E00A73DD4 /* Vison_GPTApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		84342C882BE6422F00A73DD4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84342C912BE6422F00A73DD4 /* Vison_GPTTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		84342C8E2BE6422F00A73DD4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 84342C762BE6422E00A73DD4 /* Vison_GPT */;
+			targetProxy = 84342C8D2BE6422F00A73DD4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		84342C922BE6422F00A73DD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = xros;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				XROS_DEPLOYMENT_TARGET = 1.1;
+			};
+			name = Debug;
+		};
+		84342C932BE6422F00A73DD4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = xros;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				XROS_DEPLOYMENT_TARGET = 1.1;
+			};
+			name = Release;
+		};
+		84342C952BE6422F00A73DD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Vison_GPT/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "maneesh.Vison-GPT";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+			};
+			name = Debug;
+		};
+		84342C962BE6422F00A73DD4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Vison_GPT/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "maneesh.Vison-GPT";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+			};
+			name = Release;
+		};
+		84342C982BE6422F00A73DD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "maneesh.Vison-GPTTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Vison_GPT.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Vison_GPT";
+				XROS_DEPLOYMENT_TARGET = 1.1;
+			};
+			name = Debug;
+		};
+		84342C992BE6422F00A73DD4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "maneesh.Vison-GPTTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Vison_GPT.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Vison_GPT";
+				XROS_DEPLOYMENT_TARGET = 1.1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		84342C722BE6422E00A73DD4 /* Build configuration list for PBXProject "Vison_GPT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84342C922BE6422F00A73DD4 /* Debug */,
+				84342C932BE6422F00A73DD4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84342C942BE6422F00A73DD4 /* Build configuration list for PBXNativeTarget "Vison_GPT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84342C952BE6422F00A73DD4 /* Debug */,
+				84342C962BE6422F00A73DD4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84342C972BE6422F00A73DD4 /* Build configuration list for PBXNativeTarget "Vison_GPTTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84342C982BE6422F00A73DD4 /* Debug */,
+				84342C992BE6422F00A73DD4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		84342C7C2BE6422E00A73DD4 /* RealityKitContent */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RealityKitContent;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 84342C6F2BE6422E00A73DD4 /* Project object */;
+}
